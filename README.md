@@ -59,8 +59,5 @@ Record only the tools actually used, including versions where possible:
 - [ ] Repository checked for secrets, credentials, private data, and unauthorized target information
 
 ## Author
-- **Name:** [TODO]
-- **Roll number:** [TODO]
-- **Branch / year:** [TODO]
-- **Course / organization:** [TODO]
-- **Submission date:** [TODO]
+- **Name:** S.Rithwik Sai
+  
